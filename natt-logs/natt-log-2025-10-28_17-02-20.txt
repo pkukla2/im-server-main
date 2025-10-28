@@ -1,0 +1,237 @@
+[17:02:20][PluginLoader][WARNING] Plugins directory not found.
+[17:02:20][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/im-server-config/-/raw/main/test-config-4.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[17:02:20][NATTCore][INFO] Working directory path: C:\Users\pavli\Desktop\im-server-main\im-server-main
+[17:02:20][NATTCore][INFO] Start loading of the configuration file ...
+[17:02:20][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/im-server-config/-/raw/main/test-config-4.yaml?ref_type=heads)
+[17:02:20][NATTCore][INFO] Configuration loading done
+[17:02:20][NATTCore][INFO] Start building test structure according to the configuration ...
+[17:02:20][NATTCore][INFO] Test structure ...
+[17:02:20][NATTCore][INFO] Test structure building done
+[17:02:20][NATTCore][INFO] Start test executing ...
+[17:02:20][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[17:02:20][NATTCore][INFO] Starts execution on the root keyword  ...
+[17:02:20][MessageBuffer][INFO] Message buffer created for module with name: default
+[17:02:20][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar 9999 10
+[17:02:20][ProcessManager][INFO] New PID (23068) added to file
+[17:02:20][WaitKw][INFO] Waiting: 3000 ms
+[17:02:21][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'IM server listening on port 9999, maximum nr. of connections=10...'
+[17:02:23][MessageBuffer][INFO] Message buffer created for module with name: client-1
+[17:02:23][TelnetClient][INFO] (client-1) Telnet client connected to host with the address: 'localhost' on port '9999'
+[17:02:23][MessageBuffer][INFO] Message buffer created for module with name: client-2
+[17:02:23][TelnetClient][INFO] (client-2) Telnet client connected to host with the address: 'localhost' on port '9999'
+[17:02:23][MessageBuffer][INFO] Message buffer created for module with name: client-3
+[17:02:23][TelnetClient][INFO] (client-3) Telnet client connected to host with the address: 'localhost' on port '9999'
+[17:02:23][WaitKw][INFO] Waiting: 2000 ms
+[17:02:23][MessageBuffer][INFO] Message added to buffer [ Mod: client-3 | Tag:  ] Content: ''
+[17:02:23][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: ''
+[17:02:23][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: ''
+[17:02:23][MessageBuffer][INFO] Message added to buffer [ Mod: client-3 | Tag:  ] Content: 'Welcome to the chat server!'
+[17:02:23][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: 'Welcome to the chat server!'
+[17:02:23][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: 'Welcome to the chat server!'
+[17:02:23][MessageBuffer][INFO] Message added to buffer [ Mod: client-3 | Tag:  ] Content: 'Please set your name using #setMyName <name>'
+[17:02:23][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: 'Please set your name using #setMyName <name>'
+[17:02:23][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: 'Please set your name using #setMyName <name>'
+[17:02:23][MessageBuffer][INFO] Message added to buffer [ Mod: client-3 | Tag:  ] Content: 'System: User null joined room public'
+[17:02:23][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: 'System: User null joined room public'
+[17:02:23][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: 'System: User null joined room public'
+[17:02:25][TelnetClient][INFO] (client-1) Message send: Klient1
+[17:02:25][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:25][TelnetClient][INFO] (client-2) Message send: Klient2
+[17:02:25][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:25][TelnetClient][INFO] (client-3) Message send: Klient3
+[17:02:25][MessageBuffer][INFO] Message added to buffer [ Mod: client-3 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:25][WaitKw][INFO] Waiting: 800 ms
+[17:02:26][TestSuiteKw][INFO] Test case 'Zaklaní test komunikace 1' starts executing now
+[17:02:26][TelnetClient][INFO] (client-1) Message send: Hello, world!
+[17:02:26][WaitKw][INFO] Waiting: 1000 ms
+[17:02:26][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:27][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable 'You must set your name first using #setMyName <name>' must contains expected text '[Klient1] >> Hello, world!')
+[17:02:27][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable 'You must set your name first using #setMyName <name>' must contains expected text '[Klient1] >> Hello, world!')
+[17:02:27][TestSuiteKw][ERROR] Test suite 'Testování běžné komunikace' - Test case 'Zaklaní test komunikace 1' failed
+[17:02:27][MessageBuffer][INFO] Message buffer cleared
+[17:02:28][TestSuiteKw][INFO] Test case 'Zaklaní test komunikace 2' starts executing now
+[17:02:28][TelnetClient][INFO] (client-1) Message send: Testing 123
+[17:02:28][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:28][TelnetClient][INFO] (client-2) Message send: 12345 - 67890
+[17:02:28][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:28][TelnetClient][INFO] (client-3) Message send: This is a test message
+[17:02:28][MessageBuffer][INFO] Message added to buffer [ Mod: client-3 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:28][WaitKw][INFO] Waiting: 1000 ms
+[17:02:29][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 
+[17:02:29][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable '' must equals expected text '[Klient2] >> 12345 - 67890')
+[17:02:29][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 
+[17:02:29][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable '' must contains expected text '[Klient3] >> This is a test message')
+[17:02:29][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 
+[17:02:29][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable '' must contains expected text '[Klient1] >> Testing 123')
+[17:02:29][TestSuiteKw][ERROR] Test suite 'Testování běžné komunikace' - Test case 'Zaklaní test komunikace 2' failed
+[17:02:29][MessageBuffer][INFO] Message buffer cleared
+[17:02:30][TestSuiteKw][INFO] Test case 'Test odeslání soukromé zprávy' starts executing now
+[17:02:30][TelnetClient][INFO] (client-2) Message send: #sendPrivate Klient3 This is a private message
+[17:02:30][WaitKw][INFO] Waiting: 1000 ms
+[17:02:30][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:31][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 
+[17:02:31][NATTContext][INFO] Data has been stored in to the variable 'var-2'. Data value: 
+[17:02:31][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable '' must contains expected text '[Klient2] >> This is a private message')
+[17:02:31][TestSuiteKw][ERROR] Test suite 'Testování běžné komunikace' - Test case 'Test odeslání soukromé zprávy' failed
+[17:02:31][MessageBuffer][INFO] Message buffer cleared
+[17:02:32][MessageBuffer][INFO] Message buffer cleared
+[17:02:32][TestSuiteKw][INFO] Test case 'Test vstoupení do diskuzní místnosti' starts executing now
+[17:02:32][TelnetClient][INFO] (client-1) Message send: #join MyGroup1
+[17:02:32][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:32][TelnetClient][INFO] (client-2) Message send: #join MyGroup1
+[17:02:32][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:32][WaitKw][INFO] Waiting: 1000 ms
+[17:02:33][TelnetClient][INFO] (client-1) Message send: #groups
+[17:02:33][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:33][WaitKw][INFO] Waiting: 1000 ms
+[17:02:34][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable 'You must set your name first using #setMyName <name>' must contains expected text 'MyGroup1')
+[17:02:34][TelnetClient][INFO] (client-1) Message send: #leave public
+[17:02:34][TelnetClient][INFO] (client-2) Message send: #leave public
+[17:02:34][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:34][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:34][WaitKw][INFO] Waiting: 1000 ms
+[17:02:35][TelnetClient][INFO] (client-1) Message send: #groups
+[17:02:35][WaitKw][INFO] Waiting: 1000 ms
+[17:02:35][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:36][TestSuiteKw][ERROR] Test suite 'Testování diskuzních místností' - Test case 'Test vstoupení do diskuzní místnosti' failed
+[17:02:36][MessageBuffer][INFO] Message buffer cleared
+[17:02:36][TestSuiteKw][INFO] Test case 'Test komunikace v diskuzní místnosti' starts executing now
+[17:02:36][TelnetClient][INFO] (client-1) Message send: This is private message
+[17:02:36][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:36][WaitKw][INFO] Waiting: 1000 ms
+[17:02:37][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable 'You must set your name first using #setMyName <name>' must contains expected text 'This is private message')
+[17:02:37][TelnetClient][INFO] (client-3) Message send: #join MyGroup1
+[17:02:37][WaitKw][INFO] Waiting: 1000 ms
+[17:02:37][MessageBuffer][INFO] Message added to buffer [ Mod: client-3 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:38][TelnetClient][INFO] (client-1) Message send: This is private message
+[17:02:38][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: 'You must set your name first using #setMyName <name>'
+[17:02:38][WaitKw][INFO] Waiting: 1000 ms
+[17:02:39][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable 'You must set your name first using #setMyName <name>' must contains expected text 'This is private message')
+[17:02:39][TestSuiteKw][ERROR] Test suite 'Testování diskuzních místností' - Test case 'Test komunikace v diskuzní místnosti' failed
+[17:02:39][MessageBuffer][INFO] Message buffer cleared
+[17:02:40][MessageBuffer][INFO] Message buffer cleared
+[17:02:40][TestSuiteKw][INFO] Test case 'Test změny jména' starts executing now
+[17:02:40][TelnetClient][INFO] (client-1) Message send: #setMyName NoveJmeno1
+[17:02:40][WaitKw][INFO] Waiting: 1000 ms
+[17:02:40][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: 'System: User NoveJmeno1 joined room public'
+[17:02:40][MessageBuffer][INFO] Message added to buffer [ Mod: client-3 | Tag:  ] Content: 'System: User NoveJmeno1 joined room public'
+[17:02:40][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: 'Your name has been set to: NoveJmeno1'
+[17:02:41][TelnetClient][INFO] (client-1) Message send: This is new message
+[17:02:41][WaitKw][INFO] Waiting: 1000 ms
+[17:02:41][MessageBuffer][INFO] Message added to buffer [ Mod: client-3 | Tag:  ] Content: '[NoveJmeno1] >> This is new message'
+[17:02:41][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: '[NoveJmeno1] >> This is new message'
+[17:02:41][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: '[NoveJmeno1] >> This is new message'
+[17:02:42][TestSuiteKw][INFO] Test suite 'Testování příkazu pro změnů jména' - Test case 'Test změny jména' passed
+[17:02:42][MessageBuffer][INFO] Message buffer cleared
+[17:02:43][TestSuiteKw][INFO] Test case 'Test změny na neunikátní jméno' starts executing now
+[17:02:43][TelnetClient][INFO] (client-1) Message send: #setMyName Klient2
+[17:02:43][WaitKw][INFO] Waiting: 1000 ms
+[17:02:43][MessageBuffer][INFO] Message added to buffer [ Mod: client-3 | Tag:  ] Content: 'System: User Klient2 joined room public'
+[17:02:43][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: 'Your name has been set to: Klient2'
+[17:02:43][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: 'System: User Klient2 joined room public'
+[17:02:44][TelnetClient][INFO] (client-1) Message send: This is new message
+[17:02:44][MessageBuffer][INFO] Message added to buffer [ Mod: client-1 | Tag:  ] Content: '[Klient2] >> This is new message'
+[17:02:44][WaitKw][INFO] Waiting: 1000 ms
+[17:02:44][MessageBuffer][INFO] Message added to buffer [ Mod: client-2 | Tag:  ] Content: '[Klient2] >> This is new message'
+[17:02:44][MessageBuffer][INFO] Message added to buffer [ Mod: client-3 | Tag:  ] Content: '[Klient2] >> This is new message'
+[17:02:45][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable '[Klient2] >> This is new message' must contains expected text '[NoveJmeno1] >> This is new message')
+[17:02:45][TestSuiteKw][ERROR] Test suite 'Testování příkazu pro změnů jména' - Test case 'Test změny na neunikátní jméno' failed
+[17:02:45][MessageBuffer][INFO] Message buffer cleared
+[17:02:46][MessageBuffer][INFO] Message buffer cleared
+[17:02:46][MessageBuffer][INFO] Message buffer cleared
+[17:02:46][ExternalProgramRunner][INFO] (default) Termiting external application
+[17:02:46][ProcessManager][INFO] PID (23068) removed from file
+[17:02:46][TelnetClient][WARNING] (client-1) Connection closed
+[17:02:46][TelnetClient][WARNING] (client-2) Connection closed
+[17:02:46][TelnetClient][WARNING] (client-3) Connection closed
+[17:02:46][TelnetClient][INFO] (client-1) Telnet client [client-1] terminated
+[17:02:46][ProcessManager][INFO] PID (23068) removed from file
+[17:02:46][TelnetClient][INFO] (client-2) Telnet client [client-2] terminated
+[17:02:46][TelnetClient][INFO] (client-3) Telnet client [client-3] terminated
+[17:02:46][NATTCore][INFO] Test executing finished
+[17:02:46][NATTCore][INFO] Start generating test report
+[17:02:46][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[17:02:46][ExternalProgramRunner][WARNING] (default) Error message from external application: DBG>Output handler starting for /127.0.0.1:60368
+DBG>Input handler starting for /127.0.0.1:60369
+DBG>Input handler starting for /127.0.0.1:60370
+DBG>Output handler starting for /127.0.0.1:60369
+DBG>Input handler starting for /127.0.0.1:60368
+DBG>Output handler running for /127.0.0.1:60369
+DBG>Output handler running for /127.0.0.1:60368
+DBG>Output handler starting for /127.0.0.1:60370
+DBG>Input handler running for /127.0.0.1:60369
+DBG>Input handler running for /127.0.0.1:60368
+DBG>Output handler running for /127.0.0.1:60370
+DBG>Input handler running for /127.0.0.1:60370
+DBG>Message sent to /127.0.0.1:60370:System: User null joined room public
+
+DBG>Message sent to /127.0.0.1:60369:System: User null joined room public
+
+DBG>Message sent to /127.0.0.1:60369:System: User null joined room public
+
+DBG>Message sent to /127.0.0.1:60368:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60369:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60370:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60368:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60368:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60369:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60370:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60369:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60368:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60369:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60368:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60368:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60369:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60368:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60368:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60370:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60368:You must set your name first using #setMyName <name>
+
+DBG>Message sent to /127.0.0.1:60369:System: User NoveJmeno1 joined room public
+
+DBG>Message sent to /127.0.0.1:60370:System: User NoveJmeno1 joined room public
+
+DBG>Message sent to /127.0.0.1:60368:Your name has been set to: NoveJmeno1
+
+DBG>Message sent to /127.0.0.1:60370:[NoveJmeno1] >> This is new message
+
+DBG>Message sent to /127.0.0.1:60368:[NoveJmeno1] >> This is new message
+
+DBG>Message sent to /127.0.0.1:60369:[NoveJmeno1] >> This is new message
+
+DBG>Message sent to /127.0.0.1:60368:Your name has been set to: Klient2
+
+DBG>Message sent to /127.0.0.1:60370:System: User Klient2 joined room public
+
+DBG>Message sent to /127.0.0.1:60369:System: User Klient2 joined room public
+
+DBG>Message sent to /127.0.0.1:60369:[Klient2] >> This is new message
+
+DBG>Message sent to /127.0.0.1:60370:[Klient2] >> This is new message
+
+DBG>Message sent to /127.0.0.1:60368:[Klient2] >> This is new message
+
+
+[17:02:46][TestReportGenerator][INFO] Report saved to file
+[17:02:46][NATTCore][WARNING] Failed test cases: "Zaklaní test komunikace 1", "Zaklaní test komunikace 2", "Test odeslání soukromé zprávy", "Test vstoupení do diskuzní místnosti", "Test komunikace v diskuzní místnosti", "Test změny na neunikátní jméno"
+[17:02:46][NATTCore][INFO] Final score: 1.571429
+[17:02:46][NATTCore][ERROR] Testing done. Leaving status: FAILED
